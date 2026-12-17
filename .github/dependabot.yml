@@ -6,7 +6,9 @@ updates:
       interval: weekly
     groups:
       vocs:
-        patterns: ["vocs", "vite", "@vitejs/*"]
+        # vocs builds on waku's unstable APIs, so a waku release can break it
+        # until vocs catches up: update the two together.
+        patterns: ["vocs", "waku", "vite", "@vitejs/*"]
       graphql-markdown:
         patterns: ["@graphql-markdown/*"]
       minor-and-patch:
