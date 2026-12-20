@@ -21,7 +21,7 @@
     "react": "latest",
     "react-dom": "latest",
     "vocs": "^2.14.1",
-    "waku": "1.0.0-rc.5"
+    "waku": "1.0.0-rc.7"
   },
   "devDependencies": {
     "@argos-ci/playwright": "^8.3.0",
