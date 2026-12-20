@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # vocs 2.14.1 imports unstable_notFoundPlugin, removed in waku 1.0.0-rc.6.
+      # Stay on rc.5 until a vocs release supports newer waku.
+      - dependency-name: waku
     groups:
       vocs:
         patterns: ["vocs", "vite", "@vitejs/*"]
